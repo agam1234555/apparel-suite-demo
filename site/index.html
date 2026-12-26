@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg">
+<title>Marigold &amp; Thread demo</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:#f8f5ef;color:#0e0d0b;min-height:100vh;display:grid;place-items:center;padding:24px}
+main{max-width:640px;width:100%}
+h1{font-family:Georgia,serif;font-size:34px;margin-bottom:8px}
+p{color:#6b6760;line-height:1.55}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
+a{display:block;background:#fff;border:1px solid #e5dfd2;border-radius:12px;padding:20px;text-decoration:none;color:inherit}
+a:hover,a:focus-visible{border-color:#c9922a;outline:none}
+b{display:block;font-size:17px;margin-bottom:6px}
+.note{background:#fdf0d5;color:#6b4a0c;border-radius:8px;padding:12px 14px;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Marigold &amp; Thread</h1>
+  <p>A shopping app and an admin panel for a clothing shop.</p>
+  <div class="links">
+    <a href="app/"><b>Shopping app</b><p>Browse, add to cart and place a pretend order.</p></a>
+    <a href="admin/"><b>Admin panel</b><p>Manage products and move orders along.</p></a>
+  </div>
+  <p class="note">This is a demo with made-up products and orders. Nothing you do is sent anywhere, no payment is taken, and everything resets when you reload. The two apps do not share data here.</p>
+</main>
+</body>
+</html>

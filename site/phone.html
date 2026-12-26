@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg">
+<title>Marigold &amp; Thread shopping app demo</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:#f0ece2;color:#0e0d0b;min-height:100vh;display:flex;align-items:center;justify-content:center;gap:56px;padding:20px}
+iframe{width:390px;height:min(844px,calc(100vh - 40px));border:10px solid #0e0d0b;border-radius:40px;background:#fff;box-sizing:content-box;height:min(824px,calc(100vh - 60px))}
+aside{max-width:320px}
+h1{font-family:Georgia,serif;font-size:30px;margin-bottom:12px}
+p,li{color:#6b6760;line-height:1.6;font-size:15px}
+ul{padding-left:18px;margin:14px 0}
+a{color:#9a6e1a}
+@media(max-width:820px){aside{display:none}}
+</style>
+</head>
+<body>
+<iframe src="app/" title="Shopping app demo"></iframe>
+<aside>
+  <h1>Shopping app</h1>
+  <p>Demo with made-up products and orders. No payment is taken and nothing is sent.</p>
+  <ul>
+    <li>Try pincode 999901, 999902 or 999903 at checkout. 999904 is out of range.</li>
+    <li>If you sign out, any 10-digit number and OTP 123456 signs you back in.</li>
+    <li>Reload to reset everything.</li>
+  </ul>
+  <p><a href="./">Back</a> · <a href="admin/">Open the admin panel</a></p>
+</aside>
+</body>
+</html>
