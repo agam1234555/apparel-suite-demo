@@ -6,6 +6,8 @@ A shopping app for customers and an admin panel for the owner of a clothing shop
 
 **[Try the live demo](https://agam1234555.github.io/apparel-suite-demo/)**. It runs in your browser with sample data.
 
+**[Open the live version](https://marigold-thread.web.app)**. This is the same sample shop running on Firebase with a real database: customers order as guests with cash on delivery, and the admin panel needs a sign-in. Orders are saved but nothing is delivered, so please do not enter real details.
+
 ![Admin dashboard with sample orders](screenshots/admin-dashboard-desktop.png)
 
 **Stack:** React Native (Expo 51, Expo Router), React Native for Web, TypeScript, Zustand, React 19, Vite, Firebase (Auth, Firestore, Cloud Functions), Razorpay, Google Maps, GitHub Actions, live demo on GitHub Pages. The demo itself uses none of the live services.
@@ -87,7 +89,7 @@ The screens are the same code in both modes. The demo build swaps the service mo
 
 ## 6. Known limits
 
-- Everything is sample data, including the shop name. No payment is taken, and nothing you enter leaves the browser. Fonts and icons load from public font hosts.
+- Everything is sample data, including the shop name. No payment is taken, and in the demo nothing you enter leaves the browser. Fonts and icons load from public font hosts.
 - The two apps do not share data in the demo, and a reload resets both.
 - The dashboard's summary cards and charts are fixed example figures.
 - Customers, Inventory, Delivery Zones, WhatsApp, Sales, Invoices and Settings in the admin panel are placeholders, and so are its search, export, filter and edit buttons. In the app, wishlist and saved addresses are placeholders and the promo code is not applied.
